@@ -566,7 +566,7 @@ Transform:
   m_GameObject: {fileID: 232115731}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.6, y: 1.3, z: 0}
+  m_LocalPosition: {x: -4.609999, y: 1.3, z: 0}
   m_LocalScale: {x: 4, y: 11.498889, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -592,8 +592,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef786b4ae4c1f4949a95c3f0f2964569, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneForce
-  pushDirection: {x: 0, y: 1}
-  pushForce: 500
+  pushDirection: {x: 0, y: -1}
+  pushForce: 100
 --- !u!61 &232115734
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1381,7 +1381,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1589429197328822715, guid: 32152a114b7059243baf71a4e44586c6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.6
+      value: -4.61
       objectReference: {fileID: 0}
     - target: {fileID: 1589429197328822715, guid: 32152a114b7059243baf71a4e44586c6, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2470,7 +2470,7 @@ Transform:
   m_GameObject: {fileID: 874796243}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.62, y: 1.3, z: 0}
+  m_LocalPosition: {x: 4.6099997, y: 1.3, z: 0}
   m_LocalScale: {x: 4, y: 11.498889, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2488,8 +2488,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef786b4ae4c1f4949a95c3f0f2964569, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneForce
-  pushDirection: {x: 0, y: -1}
-  pushForce: 10
+  pushDirection: {x: 0, y: 1}
+  pushForce: 500
 --- !u!61 &874796246
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3309,7 +3309,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5620615440621474696, guid: 9a773ae47cb7d5a489969eabb3c29d4c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.6
+      value: 4.63
       objectReference: {fileID: 0}
     - target: {fileID: 5620615440621474696, guid: 9a773ae47cb7d5a489969eabb3c29d4c, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4643,7 +4643,7 @@ Transform:
   m_GameObject: {fileID: 1717238393}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.62, y: 1.3, z: 0}
+  m_LocalPosition: {x: -4.589999, y: 1.3, z: 0}
   m_LocalScale: {x: 4, y: 11.4256525, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4661,8 +4661,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef786b4ae4c1f4949a95c3f0f2964569, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneForce
-  pushDirection: {x: 0, y: -1}
-  pushForce: 10
+  pushDirection: {x: 0, y: 1}
+  pushForce: 500
 --- !u!61 &1717238396
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -5523,7 +5523,7 @@ Transform:
   m_GameObject: {fileID: 1982624120}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.6, y: 1.3, z: 0}
+  m_LocalPosition: {x: 4.6299996, y: 1.3, z: 0}
   m_LocalScale: {x: 4, y: 11.4256525, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5596,8 +5596,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef786b4ae4c1f4949a95c3f0f2964569, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZoneForce
-  pushDirection: {x: 0, y: 1}
-  pushForce: 500
+  pushDirection: {x: 0, y: -1}
+  pushForce: 100
 --- !u!4 &1997798507 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4731769169295925029, guid: 0249eea50694bdc4d84f9bbc245d4b33, type: 3}
